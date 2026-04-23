@@ -1,0 +1,127 @@
+.chatroom__messages {
+  background-color: white;
+  direction: rtl;
+  height: 400px;
+  overflow: auto;
+  -webkit-transform: rotate(180deg);
+  transform: rotate(180deg);
+}
+.chatroom__chatbar {
+  background-color: #ECFFDC;
+  display: flex;
+  flex-direction: column-reverse
+}
+.fontstyle{
+  font-weight: bold;
+  background-color: white;
+}
+.pointer{
+  cursor: pointer;
+}
+
+.chatStartMsg {
+  color:#60AFFE !important ;
+}
+
+.dateFontBold {
+  font-weight: bold
+}
+
+.rgtMsgTime {
+  color: #b2b1b1;
+   font-size: 82%;
+}
+
+.color_one{
+  background-color: red;
+}
+
+.color_two{
+ background-color: green;
+}
+
+.color_three{
+  background-color: black;
+}
+
+.color_four{
+  background-color: orange;
+}
+
+.color_five{
+  background-color: brown;
+}
+
+.color_six{
+  background-color: silver;
+}
+
+.color_saven{
+  background-color: purple;
+}
+
+.color_eight{
+  background-color: blue;
+}
+
+.color_nine{
+  background-color: indigo;
+}
+
+.color_ten{
+  background-color: violet;
+}
+
+.text_color{
+  color: white;
+}
+
+.lftTopBorder {
+  border: 1px solid #D3D3D3;
+  border-bottom-color: transparent
+}
+.rgtTopBorder {
+  border: 1px solid #D3D3D3;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+}
+
+
+.rghtBorder{
+  border: 1px solid #D3D3D3;
+  border-left-color: transparent;
+  border-bottom-color: transparent;
+}
+
+ .botHeader {
+font-size: 80%;
+color: #60AFFE;
+  }
+
+  span + span {
+    margin-left: 10px;
+}
+
+.tiIcon{
+  fill:#000000;
+}
+
+.tiscrollH{
+  height:17.3rem;
+}
+
+.startMessage{
+  margin-bottom: 13.5%; 
+  font-size: 18px;
+}
+
+.tiSN{
+  height: 1.5rem; 
+  width: 1.5rem ;
+  border-radius: 50% ;
+}
+
+.tiInput{
+  height :2rem;
+}

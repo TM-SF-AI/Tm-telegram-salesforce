@@ -1,0 +1,57 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 05-25-2022
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<template>
+  <article class="slds-card">
+    <div class="slds-card__header slds-p-around_none slds-m-around_none ">
+      <header >
+        <lightning-input type="search" onchange={handleKeyChange} class="slds-m-bottom_small" value={searchKey} placeholder="Search" variant="label-hidden" ></lightning-input> 
+      </header>
+    </div>
+    
+    <div class="slds-card__body slds-card__body_inner">
+      <div class="slds-form-element">
+        <div class="slds-form-element__control">
+          <div class="slds-scrollable_y" >
+            <template if:true={displaySearchChatUserList}>
+              <ul>
+                <template for:each={displaySearchChatUserList} for:item="user" for:index="index">
+                  
+                  <li key={user.chatId} data-id={user.chatId} class="slds-m-vertical_xx-small onHover_1_left " onclick={onChatItemSelect}>
+                    <div class="slds-box slds-box_xx-small">
+                    <div class="slds-grid " >
+                     
+                      <div class="slds-col slds-size_2-of-12">
+                        <span aria-hidden="true" class="slds-avatar slds-avatar_circle slds-chat-avatar">
+                          <abbr class={user.formattingClassName} title={user.title}><span>{user.shortName}</span></abbr>
+                        </span>
+                      </div>
+ 
+                      <div class="slds-col slds-size_7-of-12 slds-m-horizontal_small" >
+                          <p data-item={index} data-name={user.title} onclick={onChatItemClicked} class="slds-text-link_reset slds-truncate chatroom__username" >{user.title} </p> 
+                          <p class="slds-truncate" >{user.latestMessage}</p>
+                      </div>
+                      <div class="slds-col slds-size_3-of-12 " >
+                        <p class="recent_msg slds-m-right_small time-box">{user.recentMsgTime}</p>
+                        <template if:true={user.showMsgCount}>
+                          <span> <p class="circle1">{user.newMsgCount}</p> </span> <span> <p class="circle2">{user.newMsgCount}</p> </span>
+                        </template>
+                      </div>
+                    </div>
+                  </div>
+                  </li>
+                
+                </template>
+              </ul>
+            </template>
+          </div>
+    </div>
+    </div>
+  </div>
+  <footer class="slds-card__footer"></footer>
+  </article>   
+</template>
